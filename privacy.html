@@ -15,7 +15,7 @@
   </header>
 
   <main>
-    <small class="updated">Last updated: 20 December 2026</small>
+    <small class="updated">Last updated: 22 December 2026</small>
 
     <h2>Summary</h2>
     <ul>
@@ -28,7 +28,7 @@
     <h2>What Arca stores, and where</h2>
     <h3>On your device</h3>
     <p>
-      The documents you add, together with their names, folders, tags, notes and expiry dates, are stored on your
+      The documents you add, together with their names, folders, tags, notes and expiry dates, and any notes, checklists and passwords you save, are stored on your
       device in encrypted form (XChaCha20-Poly1305, with keys protected by your passphrase through Argon2id).
       Your passphrase and encryption keys never leave your device. If you turn on Touch ID (Mac) or fingerprint
       (Android) unlock, a copy of the vault key is kept in your device's own secure storage (the macOS Keychain or
@@ -42,6 +42,14 @@
       and cannot read your documents, their names, or any other details about them.
     </p>
 
+    <h2>Email (optional)</h2>
+    <p>If you set up email, Arca sends the messages you write, with the documents you attach, straight to your own
+      email provider over an encrypted connection. Email itself is not end-to-end encrypted, so your provider and the
+      people you write to can read it. Your email password is stored encrypted in your vault.</p>
+    <h2>Filling passwords in other apps (Android, optional)</h2>
+    <p>If you choose Arca as your phone's password service, Android shows Arca the sign-in fields on the screen you
+      are using. Arca uses them on your device only, to offer a login or to save a new one when you ask, and sends
+      them nowhere. Passwords are filled only after your fingerprint or passphrase.</p>
     <h2>Information Arca receives from Google</h2>
     <p>When you connect Google Drive, you sign in with Google in your browser and grant Arca one permission:</p>
     <ul>
@@ -58,8 +66,7 @@
     <p>
       Google gives Arca a sign-in token for this. It is stored on your device, encrypted with your vault key, and is
       used only to talk to Google Drive on your behalf. Arca talks only to Google's sign-in and Drive services
-      (<code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>) and to no
-      other server.
+      (<code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>) and to your own email provider if you set up email.
     </p>
 
     <h2>Limited Use</h2>
