@@ -15,7 +15,7 @@
   </header>
 
   <main>
-    <small class="updated">Last updated: 22 December 2026</small>
+    <small class="updated">Last updated: 23 December 2026</small>
 
     <h2>Summary</h2>
     <ul>
@@ -53,6 +53,12 @@
     <p>If you choose Arca as your phone's password service, Android shows Arca the sign-in fields on the screen you
       are using. Arca uses them on your device only, to offer a login or to save a new one when you ask, and sends
       them nowhere. Passwords are filled only after your fingerprint or passphrase.</p>
+    <h2>Filling passwords in your browser (Mac, optional)</h2>
+    <p>If you turn it on, a small extension in your browser asks Arca on the same Mac for the login of the site you are on. Arca asks for Touch ID each time and answers only with logins saved for that site. The extension looks at a page only when you press its button, keeps no passwords, and sends nothing over the internet.</p>
+
+    <h2>Looking for new versions</h2>
+    <p>Once a day Arca downloads a small public file from GitHub that says which version is newest. The request contains nothing about you, your device or your files. As with any download, GitHub sees your internet address. You can turn this off in Settings.</p>
+
     <h2>Information Arca receives from Google</h2>
     <p>When you connect Google Drive, you sign in with Google in your browser and grant Arca one permission:</p>
     <ul>
@@ -69,7 +75,7 @@
     <p>
       Google gives Arca a sign-in token for this. It is stored on your device, encrypted with your vault key, and is
       used only to talk to Google Drive on your behalf. Arca talks only to Google's sign-in and Drive services
-      (<code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>) and to your own email provider if you set up email.
+      (<code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>) to your own email provider if you set up email, and to GitHub to look for new versions.
     </p>
 
     <h2>Limited Use</h2>
