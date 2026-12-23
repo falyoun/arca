@@ -31,8 +31,8 @@
       The documents you add, together with their names, folders, tags, notes and expiry dates, and any notes, checklists and passwords you save, are stored on your
       device in encrypted form (XChaCha20-Poly1305, with keys protected by your passphrase through Argon2id).
       Your passphrase and encryption keys never leave your device. If you turn on Touch ID (Mac) or fingerprint
-      (Android) unlock, a copy of the vault key is kept in your device's own secure storage (the macOS Keychain or
-      the Android Keystore) and is only released after your biometric check. Biometric data itself is handled by
+      (Android) unlock, a copy of the vault key is kept on your device, sealed by its own security hardware (the Mac's
+      security chip, the macOS Keychain on Macs without one, or the Android Keystore) and is only released after your biometric check. Biometric data itself is handled by
       your device and is never seen by Arca.
     </p>
     <h3>In your Google Drive (optional)</h3>
